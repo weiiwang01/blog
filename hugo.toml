@@ -1,0 +1,94 @@
+baseURL = "https://blog.weiiwang.net/"
+locale = "en-us"
+title = "Weii Wang's blog"
+theme = "PaperMod"
+
+[caches]
+[caches.images]
+dir = ':cacheDir/images'
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+pygmentsUseClasses = true
+
+[minify]
+disableXML = true
+minifyOutput = true
+
+[params]
+env = "production"
+title = "Weii Wang's blog"
+description = "Professional software engineer, hobbyist hardware engineer, follow me for the stuff I made."
+keywords = ["Blog"]
+author = "Weii Wang"
+images = ["<link or path of image for opengraph, twitter-cards>"]
+DateFormat = "January 2, 2006"
+defaultTheme = "auto" # dark, light
+disableThemeToggle = false
+
+ShowReadingTime = true
+ShowShareButtons = true
+ShowPostNavLinks = true
+ShowBreadCrumbs = true
+ShowCodeCopyButtons = false
+ShowWordCount = true
+ShowRssButtonInSectionTermList = true
+UseHugoToc = true
+disableSpecial1stPost = false
+disableScrollToTop = false
+comments = false
+hidemeta = false
+hideSummary = false
+showtoc = false
+tocopen = false
+
+[params.assets]
+favicon = "/favicon.svg"
+favicon16x16 = "/favicon-16x16.png"
+favicon32x32 = "/favicon-32x32.png"
+apple_touch_icon = "/apple-touch-icon.png"
+safari_pinned_tab = "/favicon.svg"
+
+[params.label]
+text = "Weii Wang"
+
+[params.homeInfoParams]
+Title = "I make stuff."
+Content = "Professional software engineer, hobbyist hardware engineer, follow me for the stuff I made."
+
+[[params.socialIcons]]
+name = "github"
+url = "https://github.com/weiiwang01"
+
+[[params.socialIcons]]
+name = "email"
+url = "mailto:me@weiiwang.net"
+
+[params.cover]
+hidden = true
+hiddenInList = true
+hiddenInSingle = true
+
+[params.fuseOpts]
+isCaseSensitive = false
+shouldSort = true
+location = 0
+distance = 1000
+threshold = 0.4
+minMatchCharLength = 0
+limit = 10
+keys = ["title", "permalink", "summary", "content"]
+
+[[menu.main]]
+identifier = "categories"
+name = "Categories"
+url = "/categories/"
+weight = 10
+
+[[menu.main]]
+identifier = "tags"
+name = "Tags"
+url = "/tags/"
+weight = 20

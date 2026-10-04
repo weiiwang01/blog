@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="4.0000005mm"
+   height="4mm"
+   viewBox="0 0 4.0000005 4"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <rect
+     style="fill:#f5f5f5;fill-opacity:1;stroke-width:0.264583"
+     id="rect7"
+     width="4"
+     height="4"
+     x="-3.3793111e-21"
+     y="-4.7632023e-20"
+     rx="0.5" />
+  <g
+     id="layer1"
+     transform="translate(-42.508811,-92.357268)">
+    <path
+       style="font-size:2.48148px;font-family:Serif;-inkscape-font-specification:'Serif, Normal';fill:#1e1e1e;stroke-width:0.20679"
+       d="m 38.771265,110.06236 h -0.198712 l -0.414388,-1.47095 -0.414388,1.47095 H 37.545065 L 37.071306,108.383 H 36.89198 v -0.12965 h 0.660355 v 0.12965 h -0.225369 l 0.376827,1.33646 0.411964,-1.46611 h 0.196289 l 0.419234,1.48186 0.37925,-1.35221 h -0.208406 v -0.12965 h 0.521014 v 0.12965 h -0.178114 z"
+       id="text1"
+       transform="scale(1.1658038,0.85777728)"
+       aria-label="W" />
+    <path
+       style="font-size:2.48148px;font-family:Serif;-inkscape-font-specification:'Serif, Normal';fill:#1e1e1e;stroke-width:0.206788"
+       d="m -37.586008,-109.94183 h -0.198712 l -0.414388,-1.47096 -0.414388,1.47096 h -0.198712 l -0.473759,-1.67936 h -0.179326 v -0.12965 h 0.660355 v 0.12965 h -0.225369 l 0.376827,1.33646 0.411964,-1.46611 h 0.196289 l 0.419234,1.48186 0.37925,-1.35221 h -0.208406 v -0.12965 h 0.521014 v 0.12965 h -0.178114 z"
+       id="text2"
+       transform="scale(-1.1658045,-0.85777678)"
+       aria-label="W" />
+  </g>
+</svg>
