@@ -15,6 +15,8 @@ relative = true
 
 +++
 
+{{< youtube yK_otZVG5SU >}}
+
 I’ve always wanted to build a Raspberry Pi cluster. But I really don’t want one
 of those bulky ones with multiple Raspberry Pis bolted together and connected to
 a switch. There are just too many wires, and it feels a little too messy. And
