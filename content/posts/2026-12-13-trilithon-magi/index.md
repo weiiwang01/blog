@@ -8,6 +8,19 @@ categories = ["hardware"]
 tags = ["trilithon", "magi", "raspberry pi"]
 showtoc = true
 
+summary = """
+Trilithon Magi is a free and open-source three-node Raspberry Pi cluster with a
+built-in Ethernet switch and three SSDs, powered by 20V USB PD. Two Trilithon
+Magi clusters can also be connected to form a unified six-node cluster using the
+world’s first USB-C Ethernet alternate mode. With a PCB size of 122 x 85 x 9.8
+mm, Trilithon Magi is the world’s smallest Raspberry Pi cluster, and probably
+the highest-density Pi cluster. Albeit small, the Magi cluster packs all the
+features of a cluster: redundant USB PD power supplies, full-size 2280 SSDs, a
+1G Ethernet switch connecting all the Pis, a 2.5G cluster-to-cluster
+interconnect, and an on-board BMC for out-of-band management locally or remotely
+using SSH.
+"""
+
 [cover]
 image = "magi.jpg"
 alt = "Trilithon Magi Raspberry Pi cluster"
@@ -28,17 +41,7 @@ onto a passport-sized PCB, and that was how the first version of the Trilithon
 Magi cluster came about. Recently, I finished a complete redesign for Trilithon
 Magi v2, and I think maybe it’s finally time to share it with the world.
 
-To summarize, Trilithon Magi is
-a [free and open-source](https://github.com/weiiwang01/magi) three-node
-Raspberry Pi cluster with a built-in Ethernet switch and three SSDs, powered by
-20V USB PD. Two Trilithon Magi clusters can also be connected to form a unified
-six-node cluster using the world’s first USB-C Ethernet alternate mode. With a
-PCB size of 122 x 85 x 9.8 mm, Trilithon Magi is the world’s smallest Raspberry
-Pi cluster, and probably the highest-density Pi cluster. Albeit small, the Magi
-cluster packs all the features of a cluster: redundant USB PD power supplies,
-full-size 2280 SSDs, a 1G Ethernet switch connecting all the Pis, a 2.5G
-cluster-to-cluster interconnect, and an on-board BMC for out-of-band management
-locally or remotely using SSH.
+{{% param "summary" %}}
 
 ![Trilithob Magi cluster](magi.jpg)
 
