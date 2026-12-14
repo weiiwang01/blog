@@ -20,10 +20,10 @@ minifyOutput = true
 [params]
 env = "production"
 title = "Weii Wang's blog"
-description = "Professional software engineer, hobbyist hardware engineer, follow me for the stuff I made."
+description = "Hi, I'm Weii Wang, professional software engineer and hobbyist hardware engineer."
 keywords = ["Blog"]
 author = "Weii Wang"
-images = ["<link or path of image for opengraph, twitter-cards>"]
+images = []
 DateFormat = "January 2, 2006"
 defaultTheme = "auto" # dark, light
 disableThemeToggle = false
@@ -56,19 +56,27 @@ text = "Weii Wang"
 
 [params.homeInfoParams]
 Title = "I make stuff."
-Content = "Professional software engineer, hobbyist hardware engineer, follow me for the stuff I made."
+Content = "Hi, I'm Weii Wang, professional software engineer and hobbyist hardware engineer."
+
+[[params.socialIcons]]
+name = "email"
+url = "mailto:me@weiiwang.net"
 
 [[params.socialIcons]]
 name = "github"
 url = "https://github.com/weiiwang01"
 
 [[params.socialIcons]]
-name = "email"
-url = "mailto:me@weiiwang.net"
+name = "youtube"
+url = "https://www.youtube.com/@WeiisWorkshop"
+
+[[params.socialIcons]]
+name = "discord"
+url = "https://discord.gg/MGsmVCfWBw"
 
 [params.cover]
-hidden = true
-hiddenInList = true
+hidden = false
+hiddenInList = false
 hiddenInSingle = true
 
 [params.fuseOpts]
