@@ -74,6 +74,10 @@ url = "https://www.youtube.com/@WeiisWorkshop"
 name = "discord"
 url = "https://discord.gg/MGsmVCfWBw"
 
+[[params.socialIcons]]
+name = "bluesky"
+url = "https://bsky.app/profile/weiiwang.net"
+
 [params.cover]
 hidden = false
 hiddenInList = false
